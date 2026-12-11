@@ -21,7 +21,7 @@ export default function Hero() {
                      transition={{duration: 0.5, delay: 0.1 }}
                      className="font-mono text-xs tracking-widest uppercase text-muted mb-8"
                     >
-                    Software Engineer - Austin, TX
+                    Software Engineering Student - Round Rock, TX
                 </motion.p>
 
                 {/*Hero*/}
@@ -37,9 +37,8 @@ export default function Hero() {
                     transition={{duration: 0.5, delay: 0.2 }}
                     className="font-serif text-5xl leading-tight tracking-tight mb-8"
                     >
-                    Thoughtful architecture for <br/>
-                    <em className="italic text-muted">scalable</em> <br/>
-                    infrastructure.
+                    Fundamentals <em className="italic text-muted">first,</em> <br/>
+                    building always.
                 </motion.h1>
 
                 {/*About me*/}
@@ -62,14 +61,13 @@ export default function Hero() {
                     className="flex flex-col gap-6 font-mono text-lg leading-relaxed text-text mb-10"
                     >
                     <p className="font-mono text-lg leading-relaxed text-text  mb-5">
-                            I am pursuing a Bachelor of Science in Software Engineering at Arizona State University. My
-                        work and studies are focused on backend architecture, with a specific interest in Distributed
-                        Systems, Cloud Infrastructure and AI.
+                            I am studying software engineering at Arizona State University (expected Summer 2029),
+                        focused on Java, object-oriented design, and data structures.
                     </p>
-                    <p className="font-mono text-lg leading-relaxed text-text mb-10">I plan to transition directly into
-                        a Master's in Computer Science to deepen my expertise in large-scale system design. Long term,
-                        I also plan to earn a PhD in Philosophy. Outside of work and learning, I enjoy exercise, reading,
-                        watching CS2, and meeting new minds!</p>
+                    <p className="font-mono text-lg leading-relaxed text-text mb-10">In Spring 2027 I will be an
+                        undergraduate teaching assistant for CSE 110, and I serve as Collaborations Officer for ASU's
+                        AI Society. I am preparing for software engineering internship applications. Outside of work
+                        and learning, I enjoy exercise, reading, watching CS2, and meeting new minds!</p>
                 </motion.div>
 
 
