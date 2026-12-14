@@ -45,10 +45,11 @@ export default function WorkCards() {
             <div className="grid grid-cols-1 xl:grid-cols-3 gap-4">
 
                 <TiltCard>
-                    <div className="flex flex-col gap-3 px-8 py-6">
-                        <h2 className="font-serif text-lg xl:text-xl text-text">Java &amp; Data Structures</h2>
-                        <p className="font-mono text-xs leading-relaxed text-muted flex-1">Object-oriented data structures in Java through CSE 205, reinforced with daily Codewars kata practice and ongoing OOP study.</p>
-                    </div>
+                    <a href="https://github.com/DakuwoN/custom-java-data-structures" target="_blank" rel="noopener noreferrer" className="flex flex-col gap-3 px-8 py-6 h-full">
+                        <h2 className="font-serif text-lg xl:text-xl text-text">Custom Java Data Structures</h2>
+                        <p className="font-mono text-xs leading-relaxed text-muted flex-1">Core data structures implemented from scratch in Java — array list, linked list, stack, queue, binary search tree, quicksort/mergesort — plus a student record database application. CSE 205 coursework, published on GitHub.</p>
+                        <span className="font-mono text-xs text-text">View on GitHub →</span>
+                    </a>
                 </TiltCard>
 
                 <TiltCard>
